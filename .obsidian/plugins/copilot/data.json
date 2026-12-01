@@ -282,8 +282,17 @@
         "id": "opencode/hy4-flash-free",
         "displayName": "opencode/Hy4 flash Free"
       },
-      "configuredModelId": "acbc22df-b5da-44a6-a7f8-591240eb31c8",
-      "configuredAt": 1795376925811
+      "configuredModelId": "294eb063-1774-4abe-9b59-bfe2aeab82c7",
+      "configuredAt": 1796138070211
+    },
+    {
+      "providerId": "f0fad4c6-f021-49d3-a56e-dca9de7a2403",
+      "info": {
+        "id": "opencode/seaglass-alpha-free",
+        "displayName": "opencode/Seaglass Alpha Free"
+      },
+      "configuredModelId": "9e3645f3-c4dd-438a-bafa-de965bae8dc9",
+      "configuredAt": 1796138070211
     },
     {
       "providerId": "f0fad4c6-f021-49d3-a56e-dca9de7a2403",
@@ -291,8 +300,8 @@
         "id": "opencode/tidepool-alpha-free",
         "displayName": "opencode/Tidepool Alpha Free"
       },
-      "configuredModelId": "8d36d916-0f64-4760-be01-a5cac167a781",
-      "configuredAt": 1795376925812
+      "configuredModelId": "b27e10cb-0782-4d7e-b5d1-f5ba3fb220af",
+      "configuredAt": 1796138070211
     }
   ],
   "backends": {
