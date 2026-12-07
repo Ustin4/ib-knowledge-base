@@ -7,7 +7,6 @@ tags:
   - wifi
   - bluetooth
 created: 2026-05-24
-status: in-progress
 ---
 
 # 🛡️ ESP32 Marauder: Шпаргалка и Плейбук
