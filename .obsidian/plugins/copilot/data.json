@@ -52,7 +52,7 @@
   "inlineEditCommands": [],
   "projectList": [],
   "lastDismissedVersion": null,
-  "lastShownStartupVersion": null,
+  "lastShownStartupVersion": "4.1.1",
   "passMarkdownImages": true,
   "enableAutonomousAgent": true,
   "enableCustomPromptTemplating": true,
@@ -207,15 +207,6 @@
     {
       "providerId": "f0fad4c6-f021-49d3-a56e-dca9de7a2403",
       "info": {
-        "id": "opencode/beam-free",
-        "displayName": "opencode/Beam Free"
-      },
-      "configuredModelId": "b729c557-58ea-41e0-b4a4-cdfaeda58c47",
-      "configuredAt": 1795376923916
-    },
-    {
-      "providerId": "f0fad4c6-f021-49d3-a56e-dca9de7a2403",
-      "info": {
         "id": "opencode/big-pickle",
         "displayName": "opencode/Big Pickle"
       },
@@ -302,6 +293,24 @@
       },
       "configuredModelId": "b27e10cb-0782-4d7e-b5d1-f5ba3fb220af",
       "configuredAt": 1796138070211
+    },
+    {
+      "providerId": "f0fad4c6-f021-49d3-a56e-dca9de7a2403",
+      "info": {
+        "id": "opencode/subq-savant-1.4-free",
+        "displayName": "opencode/SubQ Savant 1.4 Free"
+      },
+      "configuredModelId": "1bc50efa-00a7-4eea-ac95-b461d674f90b",
+      "configuredAt": 1796672002519
+    },
+    {
+      "providerId": "f0fad4c6-f021-49d3-a56e-dca9de7a2403",
+      "info": {
+        "id": "opencode/tinsel-alpha-free",
+        "displayName": "opencode/Tinsel Alpha Free"
+      },
+      "configuredModelId": "8cf82673-3d29-4ed8-89c8-e9772391fb0d",
+      "configuredAt": 1796672002520
     }
   ],
   "backends": {
@@ -313,7 +322,6 @@
     "opencode": {
       "enabledModels": [
         "8347d3c1-004c-41f0-aa0d-fa70b4d22a0c",
-        "b729c557-58ea-41e0-b4a4-cdfaeda58c47",
         "9b046dd2-ab05-4cc7-85ff-e59f5ea1da06",
         "bc2c46b5-2ba3-4cfa-93dc-a340b1e2d474"
       ]
@@ -461,11 +469,8 @@
     ],
     "defaultEnabledIds": [
       "copilot-plus-flash",
-      "glm-5.2",
       "glm-5.3-flash",
-      "deepseek-v4-pro",
-      "deepseek-v4.1-flash",
-      "minimax-m3"
+      "deepseek-v4.1-flash"
     ]
   },
   "connectors": [],
